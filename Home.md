@@ -1,1 +1,1 @@
-Welcome to the SimpleIRCLib wiki!
+This wiki simply contains docs generated from the comments within the code, it should help with understanding what certain methods do and what methods are available, what they contain, et cetera. In case there is information missing or you need help, you could ask within the issues page
