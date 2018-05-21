@@ -2,15 +2,15 @@
 
 ## [SimpleIRCLib](SimpleIRCLib)
 
-- [`SimpleIRC`](SimpleIRCLib#simpleirc)
-- [`IrcClient`](SimpleIRCLib#ircclient)
-- [`IrcDebugMessageEventArgs`](SimpleIRCLib#ircdebugmessageeventargs)
-- [`IrcRawReceivedEventArgs`](SimpleIRCLib#ircrawreceivedeventargs)
-- [`IrcReceivedEventArgs`](SimpleIRCLib#ircreceivedeventargs)
-- [`IrcUserListReceivedEventArgs`](SimpleIRCLib#ircuserlistreceivedeventargs)
-- [`DCCClient`](SimpleIRCLib#dccclient)
-- [`DCCDebugMessageArgs`](SimpleIRCLib#dccdebugmessageargs)
-- [`DCCEventArgs`](SimpleIRCLib#dcceventargs)
+- [`SimpleIRC`](#simpleirc)
+- [`IrcClient`](#ircclient)
+- [`IrcDebugMessageEventArgs`](#ircdebugmessageeventargs)
+- [`IrcRawReceivedEventArgs`](#ircrawreceivedeventargs)
+- [`IrcReceivedEventArgs`](#ircreceivedeventargs)
+- [`IrcUserListReceivedEventArgs`](#ircuserlistreceivedeventargs)
+- [`DCCClient`](#dccclient)
+- [`DCCDebugMessageArgs`](#dccdebugmessageargs)
+- [`DCCEventArgs`](#dcceventargs)
 
 
 ## `SimpleIRC`
